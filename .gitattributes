@@ -1,0 +1,7 @@
+*.ts linguist-language=TypeScript
+bin/ara149 linguist-language=TypeScript
+tools/*.py linguist-vendored
+assets/*.svg linguist-vendored
+*.json text
+*.gif binary
+*.png binary
