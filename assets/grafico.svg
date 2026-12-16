@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="482" viewBox="0 0 760 482" font-family="Verdana, sans-serif">
+<rect width="760" height="482" fill="#0a1f0d"/>
+<text x="40" y="46" font-size="23" fill="#f0ffe6">ARA 149 — Nutrição Essencial</text>
+<text x="40" y="72" font-size="14" fill="#8fce7a">demo: Biscoito recheado fictício · % do valor diário por porção de 30 g</text>
+<text x="40" y="120" font-size="13" fill="#dff5d2">Energia (kcal)</text>
+<rect x="40" y="126" width="112" height="14" rx="7" fill="#a3e635"/><text x="164" y="138" font-size="14" fill="#bef264">7% VD</text>
+<text x="40" y="164" font-size="13" fill="#dff5d2">Carboidratos (g)</text>
+<rect x="40" y="170" width="112" height="14" rx="7" fill="#facc15"/><text x="164" y="182" font-size="14" fill="#bef264">7% VD</text>
+<text x="40" y="208" font-size="13" fill="#dff5d2">Açúcares adicionados (g)</text>
+<rect x="40" y="214" width="384" height="14" rx="7" fill="#ff3b30"/><text x="436" y="226" font-size="14" fill="#bef264">24% VD</text>
+<text x="40" y="252" font-size="13" fill="#dff5d2">Proteínas (g)</text>
+<rect x="40" y="258" width="32" height="14" rx="7" fill="#2dd4bf"/><text x="84" y="270" font-size="14" fill="#bef264">2% VD</text>
+<text x="40" y="296" font-size="13" fill="#dff5d2">Gorduras totais (g)</text>
+<rect x="40" y="302" width="174" height="14" rx="7" fill="#fb923c"/><text x="226" y="314" font-size="14" fill="#bef264">10.9% VD</text>
+<text x="40" y="340" font-size="13" fill="#dff5d2">Gorduras saturadas (g)</text>
+<rect x="40" y="346" width="218" height="14" rx="7" fill="#f87171"/><text x="270" y="358" font-size="14" fill="#bef264">13.6% VD</text>
+<text x="40" y="384" font-size="13" fill="#dff5d2">Fibra alimentar (g)</text>
+<rect x="40" y="390" width="32" height="14" rx="7" fill="#84cc16"/><text x="84" y="402" font-size="14" fill="#bef264">2% VD</text>
+<text x="40" y="428" font-size="13" fill="#dff5d2">Sódio (mg)</text>
+<rect x="40" y="434" width="144" height="14" rx="7" fill="#38bdf8"/><text x="196" y="446" font-size="14" fill="#bef264">9% VD</text>
+<text x="40" y="466" font-size="12" fill="#5d8a52">educacional, não substitui nutricionista · 127.0.0.1:1490</text>
+</svg>
